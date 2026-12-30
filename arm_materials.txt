@@ -1,0 +1,22 @@
+Part                   Material name        RGBA
+01 Chassis plate       chassis_silver       0.75 0.75 0.78 1
+02 Cable riser         riser_graphite       0.25 0.25 0.28 1
+03 Front clamp         clamp_steel          0.40 0.45 0.52 1
+04 Rear clamp          clamp_steel          0.40 0.45 0.52 1
+05 M1 Pan motor        motor_charcoal       0.12 0.12 0.14 1
+06 Pan bracket         bracket_slate        0.28 0.36 0.46 1
+07 M2 Shoulder motor   motor_charcoal       0.12 0.12 0.14 1
+08 Shoulder shoe       bracket_slate        0.28 0.36 0.46 1
+09 Upper arm rail      aluminum             0.663 0.675 0.714 1
+10 Elbow carrier       bracket_slate        0.28 0.36 0.46 1
+11 M3 Elbow motor      motor_charcoal       0.12 0.12 0.14 1
+12 M3 Spacer           spacer_titanium      0.50 0.52 0.56 1
+
+Remaining motors       motor_charcoal       0.12 0.12 0.14 1
+Forearm rail           aluminum             0.663 0.675 0.714 1
+Wrist brackets         bracket_slate        0.28 0.36 0.46 1
+Gripper housing        gripper_graphite     0.20 0.22 0.26 1
+Gripper fingers        gripper_steel        0.55 0.58 0.63 1
+Gripper pads           rubber_black         0.055 0.055 0.065 1
+Accent hardware        industrial_orange    0.95 0.38 0.08 1
+
